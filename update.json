@@ -1,21 +1,23 @@
 {
-  "version": "1.2.0",
-  "date": "2026-11-16",
+  "version": "1.4.0",
+  "date": "2027-01-01",
   "notes": [
-    "به‌روزرسانی از داخل برنامه (ویندوز و اندروید)",
-    "دکمه «بررسی به‌روزرسانی» در تنظیمات، بخش درباره"
+    "دکمه «تومان / دلار / هر دو» در داشبورد برای همه کارت‌ها",
+    "نمایش جداگانه برای هر کارت از منوی سه‌نقطه",
+    "دکمه T/$ در حالت فشرده",
+    "معادل دلاری محاسبه‌شده برای ارزها، سکه و طلا (با برچسب «معادل»)"
   ],
   "mandatory": false,
   "windows": {
-    "setupUrl": "https://github.com/asimoaxl/marketmonitor-ads/releases/download/v1.2.0/MarketMonitor-Setup-1.2.0.exe",
-    "sha256": "2ca47d9ef3a9903602c565b44cb51e74f16b1d2e3606f8d28488a007e615f5d2",
-    "size": 121403962,
-    "portableUrl": "https://github.com/asimoaxl/marketmonitor-ads/releases/download/v1.2.0/MarketMonitor-Portable-1.2.0.exe"
+    "setupUrl": "https://github.com/asimoaxl/marketmonitor-ads/releases/download/v1.4.0-windows/MarketMonitor-Setup-1.4.0.exe",
+    "sha256": "80749a76c5595004a30974fcf4e757c281079148e6c4cf6e69321ac62a21504b",
+    "size": 121426538,
+    "portableUrl": "https://github.com/asimoaxl/marketmonitor-ads/releases/download/v1.4.0-windows/MarketMonitor-Portable-1.4.0.exe"
   },
   "android": {
-    "apkUrl": "https://github.com/asimoaxl/marketmonitor-ads/releases/download/v1.2.0/MarketMonitor_Android_v1.2.0.apk",
-    "sha256": "e407c833d2bc8ffae4f23009108a5c6eb95d763c61da7ce3d544234113aba608",
-    "size": 5496445,
+    "apkUrl": "https://github.com/asimoaxl/marketmonitor-ads/releases/download/v1.4.0-android/MarketMonitor_Android_v1.4.0.apk",
+    "sha256": "eb2a5a6aed1ae9187ef35950e84edfa07240c9383cc385d897c0bf7ce23ff790",
+    "size": 5522969,
     "minSdk": 24
   }
 }

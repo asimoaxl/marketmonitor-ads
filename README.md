@@ -6,13 +6,24 @@
 
 ![داشبورد](images/screenshots/dashboard.png)
 
+## تازه‌های نسخه 1.4.0
+
+- دکمه «تومان / دلار / هر دو» در داشبورد، برای نمایش همه کارت‌ها به تومان، دلار یا هر دو
+- انتخاب نمایش جداگانه برای هر کارت از منوی سه‌نقطه
+- دکمه T/$ در حالت فشرده
+- معادل دلاری برای ارزها، سکه و طلا (با برچسب «معادل»)
+
+اگر نسخه 1.2.0 به بالا را دارید، پیام آپدیت داخل خود برنامه می‌آید؛ دکمه «به‌روزرسانی» را بزنید.
+
 ## دانلود
 
-آخرین نسخه را از بخش [Releases](https://github.com/asimoaxl/marketmonitor-ads/releases) بگیرید:
+| سیستم | فایل | صفحه دانلود |
+|---|---|---|
+| ویندوز ۱۰ و ۱۱، نصبی (پیشنهادی) | `MarketMonitor-Setup-1.4.0.exe` | [نسخه ویندوز](https://github.com/asimoaxl/marketmonitor-ads/releases/tag/v1.4.0-windows) |
+| ویندوز، بدون نصب | `MarketMonitor-Portable-1.4.0.exe` | [نسخه ویندوز](https://github.com/asimoaxl/marketmonitor-ads/releases/tag/v1.4.0-windows) |
+| اندروید ۷ به بالا | `MarketMonitor_Android_v1.4.0.apk` | [نسخه اندروید](https://github.com/asimoaxl/marketmonitor-ads/releases/tag/v1.4.0-android) |
 
-- ویندوز، نصبی: `MarketMonitor-Setup-<نسخه>.exe`
-- ویندوز، بدون نصب: `MarketMonitor-Portable-<نسخه>.exe`
-- اندروید ۷ به بالا: `MarketMonitor_Android_v<نسخه>.apk`
+همه نسخه‌ها: [Releases](https://github.com/asimoaxl/marketmonitor-ads/releases)
 
 ## قیمت نهایی چطور محاسبه می‌شود
 
