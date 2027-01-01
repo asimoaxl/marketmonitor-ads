@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "ads": [
+    {
+      "id": "marketmonitor-sources",
+      "title": "مانیتور بازار",
+      "text": "میانگین قیمت از چند منبع معتبر، با نمودار تاریخچه. رایگان برای ویندوز و اندروید.",
+      "durationSeconds": 6,
+      "enabled": true,
+      "bgColor": "#0f766e,#2563eb"
+    },
+    {
+      "id": "marketmonitor-banner",
+      "title": "",
+      "text": "",
+      "image": "images/marketmonitor.png",
+      "link": "https://github.com/asimoaxl/marketmonitor-ads",
+      "durationSeconds": 8,
+      "enabled": true,
+      "bgColor": "#2563eb,#8b5cf6"
+    }
+  ]
+}
